@@ -1,104 +1,178 @@
+<div align="center">
+
 # 🔐 Cybersecurity Internship – Week 2
-## Implementing Security Measures
 
-This repository contains the deliverables for **Week 2** of my Cybersecurity Internship at **DevelopersHub Corporation**.
+### Implementing Security Measures • Authentication • Secure Coding
 
-The objective of this phase was to strengthen the security of a web application by implementing secure coding practices and improving authentication and data protection mechanisms.
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Validator.js](https://img.shields.io/badge/Validator.js-Input_Validation-success?style=for-the-badge)
+![Bcrypt](https://img.shields.io/badge/Bcrypt-Password_Hashing-blue?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-Authentication-orange?style=for-the-badge)
+![Helmet](https://img.shields.io/badge/Helmet.js-HTTP_Security-purple?style=for-the-badge)
 
----
+**DevelopersHub Corporation – Cybersecurity Internship**
 
-# 📌 Project Overview
+*Week 2: Implementing Security Measures*
 
-During Week 2, I focused on fixing the vulnerabilities identified in Week 1 by implementing industry-standard security measures.
-
-The following improvements were made:
-
-- ✅ Input Validation & Sanitization
-- ✅ Password Hashing using Bcrypt
-- ✅ JWT-Based Authentication
-- ✅ HTTP Security Headers using Helmet.js
+</div>
 
 ---
 
-# 🛡️ Security Measures Implemented
+# 📖 Overview
 
-### ✅ Input Validation
+This repository contains the deliverables for **Week 2** of my Cybersecurity Internship.
 
-- User inputs were validated using **Validator.js**.
-- Invalid email formats were rejected.
-- Empty fields were prevented.
-- Password validation rules were enforced.
+Following the vulnerability assessment conducted during **Week 1**, this phase focused on implementing essential security measures to protect the application against common web application attacks.
 
----
-
-### ✅ Password Hashing
-
-Passwords were secured using **Bcrypt** before being stored.
-
-Benefits:
-
-- Passwords are never stored in plain text.
-- Improved protection against database compromise.
-- Added password salting for stronger security.
+Industry-standard security libraries were integrated to strengthen authentication, secure user credentials, validate user input, and improve HTTP response security.
 
 ---
 
-### ✅ JWT Authentication
+# 🎯 Objectives
 
-JSON Web Tokens (JWT) were implemented to secure user authentication.
+- 🛡️ Fix vulnerabilities identified during Week 1
+- ✅ Validate and sanitize user inputs
+- 🔒 Secure user passwords using hashing
+- 🔑 Implement JWT-based authentication
+- 🌐 Improve HTTP security using Helmet.js
+
+---
+
+# 🚀 Security Enhancements
+
+### ✅ Input Validation & Sanitization
+
+Implemented using **Validator.js**
 
 Features:
 
-- Secure login sessions
-- Token generation after successful authentication
-- Protected API endpoints
-- Unauthorized access prevention
+- Email format validation
+- Required field validation
+- Password validation
+- Input sanitization
+- Prevention of invalid user submissions
 
 ---
 
-### ✅ Helmet.js Security Headers
+### 🔒 Password Hashing
 
-Helmet.js was added to improve HTTP security by enabling security headers that help protect against common web attacks.
+Implemented using **Bcrypt**
 
-Examples include:
+Passwords are securely hashed before storage to protect user credentials.
+
+Benefits:
+
+- Passwords are never stored in plain text
+- Added password salting
+- Increased resistance against credential theft
+
+---
+
+### 🔑 JWT Authentication
+
+Implemented using **JSON Web Token (JWT)**
+
+Authentication improvements include:
+
+- Secure token generation
+- Token verification
+- Protected API routes
+- Prevention of unauthorized access
+
+---
+
+### 🛡️ HTTP Security Headers
+
+Implemented using **Helmet.js**
+
+Helmet provides protection against common web vulnerabilities by setting secure HTTP response headers.
+
+Security improvements include:
 
 - Content Security Policy (CSP)
 - X-Frame-Options
 - X-Content-Type-Options
-
----
-
-# 📂 Repository Contents
-
-```
-Week2/
-│
-├── Task 2 Findings.pdf
-└── Week 2 Security Report.pdf
-```
+- Referrer Policy
+- Cross-Origin protections
 
 ---
 
 # 🧰 Technologies Used
 
-- Node.js
-- Express.js
-- Validator.js
-- Bcrypt
-- JSON Web Token (JWT)
-- Helmet.js
+| Technology | Purpose |
+|------------|---------|
+| Node.js | Backend Runtime |
+| Express.js | Web Framework |
+| Validator.js | Input Validation |
+| Bcrypt | Password Hashing |
+| JWT | Authentication |
+| Helmet.js | HTTP Security Headers |
 
 ---
 
-# 🎯 Learning Outcomes
+# 📂 Repository Structure
 
-During this week, I gained practical experience in:
+```bash
+Week2/
+│
+├── 📄 README.md
+├── 📄 Week 2 Documentation Findings.pdf
+└── 📄 Week 2 Security Report.pdf
+```
 
-- Secure input validation
-- Password encryption
-- Authentication using JWT
-- Implementing HTTP security headers
-- Secure web application development
+---
+
+# 📋 Security Measures Implemented
+
+| Security Feature | Status |
+|------------------|--------|
+| ✔ Input Validation | Completed |
+| ✔ Email Validation | Completed |
+| ✔ Password Validation | Completed |
+| ✔ Password Hashing (Bcrypt) | Completed |
+| ✔ JWT Authentication | Completed |
+| ✔ Protected API Routes | Completed |
+| ✔ Helmet Security Headers | Completed |
+
+---
+
+# 📊 Results
+
+The security enhancements introduced during Week 2 significantly improved the application's overall security posture.
+
+### Achievements
+
+- Improved user input validation
+- Protected passwords through secure hashing
+- Implemented secure authentication using JWT
+- Added HTTP security headers
+- Reduced exposure to common web vulnerabilities
+- Strengthened overall application security
+
+These improvements prepared the application for the final penetration testing phase conducted in Week 3.
+
+---
+
+# 📚 Learning Outcomes
+
+Throughout this week, I gained practical experience in:
+
+- Secure Coding Practices
+- Input Validation & Sanitization
+- Password Hashing using Bcrypt
+- JWT-Based Authentication
+- HTTP Security Headers with Helmet.js
+- Web Application Hardening
+
+---
+
+# 📄 Documentation
+
+This repository contains:
+
+- 📑 Week 2 Documentation Findings
+- 📑 Week 2 Security Report
 
 ---
 
@@ -106,8 +180,15 @@ During this week, I gained practical experience in:
 
 **Nimrah**
 
-Cybersecurity Intern | DevelopersHub Corporation
+Cybersecurity Intern  
+DevelopersHub Corporation
 
 ---
 
-⭐ Thank you for visiting this repository!
+<div align="center">
+
+### ⭐ Thank you for visiting this repository!
+
+*This repository demonstrates the implementation of essential web application security measures as part of my Cybersecurity Internship.*
+
+</div>

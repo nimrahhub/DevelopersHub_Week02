@@ -73,7 +73,7 @@ Examples include:
 ```
 Week2/
 │
-├── Week 2 Documentation Findings.pdf
+├── Task 2 Findings.pdf
 └── Week 2 Security Report.pdf
 ```
 
@@ -99,15 +99,6 @@ During this week, I gained practical experience in:
 - Authentication using JWT
 - Implementing HTTP security headers
 - Secure web application development
-
----
-
-# 📄 Documentation
-
-This repository contains:
-
-- Week 2 Documentation Findings
-- Week 2 Security Report
 
 ---
 
